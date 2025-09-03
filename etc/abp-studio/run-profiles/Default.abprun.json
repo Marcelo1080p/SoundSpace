@@ -1,0 +1,18 @@
+﻿{
+  "applications": {
+    "SoundSpace.HttpApi.Host": {
+      "type": "dotnet-project",
+      "launchUrl": "https://localhost:44331",
+      "path": "../../../src/SoundSpace.HttpApi.Host/SoundSpace.HttpApi.Host.csproj",
+      "kubernetesService": ".*-httpapihost$",
+      "healthCheckEndpoint": "/health-status",
+      "healthUiEndpoint": "/health-ui",
+      "execution": {
+        "order": 4
+      }
+    }
+  },
+  "containers": {
+    "serviceName": "SoundSpace-Containers",
+  }
+}

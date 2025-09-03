@@ -1,0 +1,101 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.3.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.3.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.3.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.3.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.3.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.3.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.3.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.3.2",
+      "isInstalled": true
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "SoundSpace.Application": {
+      "path": "src/SoundSpace.Application/SoundSpace.Application.abppkg",
+      "folder": "src"
+    },
+    "SoundSpace.Application.Tests": {
+      "path": "test/SoundSpace.Application.Tests/SoundSpace.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "SoundSpace.Domain.Shared": {
+      "path": "src/SoundSpace.Domain.Shared/SoundSpace.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "SoundSpace.Application.Contracts": {
+      "path": "src/SoundSpace.Application.Contracts/SoundSpace.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "SoundSpace.HttpApi": {
+      "path": "src/SoundSpace.HttpApi/SoundSpace.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "SoundSpace.HttpApi.Client": {
+      "path": "src/SoundSpace.HttpApi.Client/SoundSpace.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "SoundSpace.EntityFrameworkCore.Tests": {
+      "path": "test/SoundSpace.EntityFrameworkCore.Tests/SoundSpace.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "SoundSpace.EntityFrameworkCore": {
+      "path": "src/SoundSpace.EntityFrameworkCore/SoundSpace.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "SoundSpace.TestBase": {
+      "path": "test/SoundSpace.TestBase/SoundSpace.TestBase.abppkg",
+      "folder": "test"
+    },
+    "SoundSpace.Domain.Tests": {
+      "path": "test/SoundSpace.Domain.Tests/SoundSpace.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "SoundSpace.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/SoundSpace.HttpApi.Client.ConsoleTestApp/SoundSpace.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "SoundSpace.DbMigrator": {
+      "path": "src/SoundSpace.DbMigrator/SoundSpace.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "SoundSpace.HttpApi.Host": {
+      "path": "src/SoundSpace.HttpApi.Host/SoundSpace.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "SoundSpace.Domain": {
+      "path": "src/SoundSpace.Domain/SoundSpace.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}
